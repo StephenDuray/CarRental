@@ -67,7 +67,7 @@ namespace CarRentalsSystem
                     label13.Visible = true; ColorBox.Visible = true;
                     label14.Visible = true; DailyRateBox.Visible = true;
                     label15.Visible = true; MileageBox.Visible = true;
-                    button1.Visible = true; // OK button
+                    button1.Visible = false; // OK button
 
                     // leave gender/dob hidden for vehicle
                 }
@@ -211,6 +211,7 @@ namespace CarRentalsSystem
                         ColorBox.Clear();
                         DailyRateBox.Clear();
                         MileageBox.Clear();
+
                     }
                     else
                     {
@@ -268,7 +269,7 @@ namespace CarRentalsSystem
 
         private void textBox8_TextChanged(object sender, EventArgs e)
         {
-
+            
         }
 
         private void CustomerBox_TextChanged(object sender, EventArgs e)
